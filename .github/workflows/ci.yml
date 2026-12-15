@@ -216,7 +216,7 @@ jobs:
       # built for WebAssembly as the package carries it. The Date library job runs the same tests on
       # Linux and macOS. Each command is checked on its own, because a pwsh step otherwise answers only
       # for its last one, and the tests would run on whatever module an earlier build left.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22'
 
@@ -392,7 +392,7 @@ jobs:
 
       # The oldest Node the npm package declares (its engines), which is the one whose JSON.parse a
       # FILETIME depends on (npm/chronomock/lib/document.js).
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22'
 
