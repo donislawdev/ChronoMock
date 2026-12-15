@@ -32,7 +32,7 @@ minhook = "0.9"
 # tree, except r-efi (UEFI targets only), which offers LGPL-2.1-or-later as a third choice - the
 # exception and its reason are in .github/scripts/dependency_gate.py.
 proptest = { version = "1.12", default-features = false, features = ["std"] }
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_System_JobObjects",
